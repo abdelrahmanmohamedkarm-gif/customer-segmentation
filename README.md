@@ -4,7 +4,7 @@ Segment online-retail customers by purchasing behaviour using RFM analysis and K
 
 ## Demo
 
-Live app: _add the Streamlit Cloud link here after deployment_
+Live app: https://customer-segmentation-fbmgwivcukryczvsqwxhch.streamlit.app
 
 ## Project overview
 
