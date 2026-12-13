@@ -1,0 +1,27 @@
+{
+  "dataset": "Online Retail (UCI)",
+  "rows_after_cleaning": 391284,
+  "customers": 4333,
+  "features": [
+    "Recency",
+    "Frequency",
+    "Monetary"
+  ],
+  "k": 4,
+  "silhouette_train": 0.338,
+  "silhouette_test": 0.335,
+  "classifier": "RandomForestClassifier",
+  "best_params": {
+    "model__max_depth": 10,
+    "model__n_estimators": 50
+  },
+  "cv_accuracy": 0.968,
+  "test_accuracy": 0.976,
+  "sklearn_version": "1.6.1",
+  "segment_names": {
+    "0": "VIP / Champions",
+    "1": "Lost / Dormant",
+    "2": "New / Recent",
+    "3": "Regular (Cooling)"
+  }
+}
